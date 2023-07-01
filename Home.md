@@ -4,7 +4,7 @@ by https://fiff.de/ and https://tdrm.eu/
 
 In 2022 this development was funded by https://www.deutsche-stiftung-engagement-und-ehrenamt.de/
 
-The station consists of the main-board in a closed case and a sensor-board in an "external" case with some holes. We constructed a V3 first version and a V4 second version of the mainboard and the sensorboard. We produced five V3 and ten V4 samples to test them and continue with the development of the microcontroler- and the server-software.
+The station consists of the main-board in a closed case and a sensor-board in an "external" case with some holes. We constructed a V3 first version and a V4 second version of the mainboard and the sensorboard. We produced five V3 and ten V4 samples to test them and to continue with the development of the microcontroler- and the server-software.
 
 Now we plan to completely rewrite the mc-firmware. We consider to use https://en.wikipedia.org/wiki/ThreadX without ms azure link.
 
