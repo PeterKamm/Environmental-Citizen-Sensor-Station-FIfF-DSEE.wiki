@@ -4,13 +4,13 @@ by https://fiff.de/ and https://tdrm.eu/
 
 In 2022 this development was funded by https://www.deutsche-stiftung-engagement-und-ehrenamt.de/
 
-The station consists of the main-board in a closed case and a sensor-board in an "external" case with some holes. We constructed a V3 first version and a V4 second version of the mainboard and the sensorboard. We produced five V3 and ten V4 samples to test them and to continue with the development of the microcontroler- and the server-software.
+The station consists of the main-board in a closed case, including a LoRaWAN module https://en.wikipedia.org/wiki/LoRa#LoRaWAN, and a sensor-board in an "external" case with some holes. We constructed a V3 first version and a V4 second version of the mainboard and the sensorboard. We produced five V3 and ten V4 samples to test them and to continue with the development of the microcontroler- and the server-software.
 
-Now we plan to completely rewrite the mc-firmware. We consider to use https://en.wikipedia.org/wiki/ThreadX without ms azure link.
+We use a MC STM32G071CBU3 https://www.st.com/en/microcontrollers-microprocessors/stm32g071cb.html and develop the firmware with STM32CubeIDE https://www.st.com/en/development-tools/stm32cubeide.html. Now we plan to completely rewrite the mc-firmware, considering to use https://en.wikipedia.org/wiki/ThreadX without ms azure link.
 
-In the next hardware revision (pcb) we want to integrate everything into a single case, integrate up to four dc/dc-converters straight onto the pcb without using modules, use one battery cell instead of two, use a larger mc and put more sensors onto the pcb, beside a lot of small changes.
+In the next hardware revision (pcb) we want to integrate everything into a single case, integrate up to four dc/dc-converters straight onto the pcb without using modules, use one battery cell instead of two, use a larger mc and put more environmental sensors onto the pcb, beside a lot of small changes.
 
-Someday we would like to integrate a https://de.wikipedia.org/wiki/Automatic_Dependent_Surveillance receiver, using a cheap DVB-T tuner with analog output, and correlate the flight tracks it with the noise level from the sky. But this will be a story for itself.
+Someday we would like to integrate a https://de.wikipedia.org/wiki/Automatic_Dependent_Surveillance receiver, using a cheap DVB-T tuner with analog output, and correlate flight tracks with the noise level from the sky. But this will be a story for itself.
 
 Here are some impressions
 
