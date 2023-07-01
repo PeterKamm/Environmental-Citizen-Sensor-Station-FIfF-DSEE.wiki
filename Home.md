@@ -1,4 +1,6 @@
-ECSS Environmental Citizen Sensor Station Prototype by https://blog.fiff.de/
+ECSS Environmental Citizen Sensor Station Prototype 
+
+by https://fiff.de/ and https://tdrm.eu/
 
 In 2022 this development was funded by https://www.deutsche-stiftung-engagement-und-ehrenamt.de/
 
